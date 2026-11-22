@@ -52,7 +52,6 @@
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
@@ -142,7 +141,6 @@
         "https://www.unibuss.no/",
         "https://www.uio.no/",
         "https://www.uis.no/nb",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.une.no/",
         "https://www.vg.no/",
@@ -152,7 +150,6 @@
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
         "https://www.vy.no/",
-        "https://www.wideroe.no/",
         "https://alesund.kommune.no/",
         "https://arvoll.osloskolen.no/"
       ]
@@ -187,8 +184,7 @@
         "https://www.udi.no/",
         "https://www.vestlandfylke.no/",
         "https://www.vybuss.no/#!/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -219,7 +215,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -322,7 +317,6 @@
         "https://www.lorenskog.kommune.no/",
         "https://www.nettavisen.no/",
         "https://www.nille.no/",
-        "https://www.nordea.no/",
         "https://www.nordrefollo.kommune.no/",
         "https://www.nordvik.no/",
         "https://www.norled.no/",
@@ -382,6 +376,7 @@
         "https://www.solastrandhotel.no/",
         "https://solstrand.com/",
         "https://www.ssb.no/",
+        "https://www.aftenbladet.no/",
         "https://www.stavanger.kommune.no/",
         "https://www.steinerskolen-stavanger.no/",
         "https://bymuseet.no/",
@@ -407,14 +402,12 @@
         "https://www.unibuss.no/",
         "https://www.uio.no/",
         "https://www.uis.no/nb",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.une.no/",
         "https://vestlia.no/",
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -434,8 +427,7 @@
         "https://www.tax-free.no/no/",
         "https://www.unibuss.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -464,7 +456,7 @@
         "https://www.minskole.no/trones",
         "https://www.tronderenergi.no/",
         "https://www.tonsberg.kommune.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://alesund.kommune.no/"
       ]
@@ -528,15 +520,13 @@
         "https://www.uloba.no/",
         "https://www.ung.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://vestlia.no/",
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -558,7 +548,7 @@
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.minskole.no/trones",
         "https://www.tronderenergi.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
@@ -575,8 +565,7 @@
         "https://www.unibuss.no/",
         "https://www.vestlandfylke.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -613,7 +602,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -726,10 +714,8 @@
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
         "https://www.ung.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://vestlia.no/",
-        "https://www.vybuss.no/#!/",
-        "https://www.wideroe.no/"
+        "https://www.vybuss.no/#!/"
       ]
     },
     {
@@ -750,14 +736,14 @@
         "https://www.telia.no/",
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.minskole.no/trones",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
     {
       "tag": "RGAA-1.1.5",
       "urls": [
-        "https://www.tronderenergi.no/"
+        "https://www.tronderenergi.no/",
+        "https://www.vg.no/"
       ]
     },
     {
@@ -803,7 +789,7 @@
         "https://www.ringerike.kommune.no/",
         "https://bymuseet.no/",
         "https://hudoy.no/",
-        "https://www.utdanningsforbundet.no/"
+        "https://www.tu.no/"
       ]
     },
     {
@@ -834,7 +820,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -887,8 +872,7 @@
         "https://www.tax-free.no/no/",
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.ung.no/",
-        "https://www.vybuss.no/#!/",
-        "https://www.wideroe.no/"
+        "https://www.vybuss.no/#!/"
       ]
     },
     {
@@ -986,8 +970,7 @@
         "https://www.unibuss.no/",
         "https://www.vestlandfylke.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -1069,7 +1052,6 @@
         "https://www.uloba.no/",
         "https://www.ung.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
@@ -1078,7 +1060,6 @@
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
         "https://www.vy.no/",
-        "https://www.wideroe.no/",
         "https://arvoll.osloskolen.no/"
       ]
     },
@@ -1125,7 +1106,7 @@
         "https://www.tronderenergi.no/",
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://vestlia.no/",
         "https://www.vybuss.no/#!/"
@@ -1170,7 +1151,7 @@
         "https://www.tronderenergi.no/",
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://vestlia.no/"
       ]
@@ -1183,7 +1164,7 @@
         "https://www.ringerike.kommune.no/",
         "https://bymuseet.no/",
         "https://hudoy.no/",
-        "https://www.utdanningsforbundet.no/"
+        "https://www.tu.no/"
       ]
     },
     {
@@ -1217,7 +1198,7 @@
         "https://www.ringerike.kommune.no/",
         "https://bymuseet.no/",
         "https://hudoy.no/",
-        "https://www.utdanningsforbundet.no/"
+        "https://www.tu.no/"
       ]
     },
     {
@@ -1254,7 +1235,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -1333,7 +1313,7 @@
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.minskole.no/trones",
         "https://www.tronderenergi.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
@@ -1409,7 +1389,6 @@
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
@@ -1437,7 +1416,7 @@
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.minskole.no/trones",
         "https://www.tronderenergi.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
@@ -1454,8 +1433,7 @@
         "https://www.unibuss.no/",
         "https://www.vestlandfylke.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -1492,7 +1470,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -1603,13 +1580,12 @@
         "https://www.uloba.no/",
         "https://www.ung.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://vestlia.no/",
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -1640,7 +1616,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://vestlia.no/",
@@ -1701,10 +1676,8 @@
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
         "https://www.ung.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://vestlia.no/",
-        "https://www.vybuss.no/#!/",
-        "https://www.wideroe.no/"
+        "https://www.vybuss.no/#!/"
       ]
     }
   ],
@@ -1736,8 +1709,7 @@
         "https://www.nordlandsmuseet.no/hjem",
         "https://www.uloba.no/",
         "https://www.udi.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -1775,8 +1747,7 @@
       "help": "Required ARIA attributes must be provided",
       "description": "Ensure elements with ARIA roles have all required ARIA attributes",
       "urls": [
-        "https://www.manpower.no/nb",
-        "https://www.wideroe.no/"
+        "https://www.manpower.no/nb"
       ]
     },
     {
@@ -1787,16 +1758,7 @@
         "https://www.sarpsborg.com/",
         "https://www.solastrandhotel.no/",
         "https://www.nordlandsmuseet.no/hjem",
-        "https://www.vestlandfylke.no/",
-        "https://www.wideroe.no/"
-      ]
-    },
-    {
-      "rule_id": "aria-required-parent",
-      "help": "Certain ARIA roles must be contained by particular parents",
-      "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
-      "urls": [
-        "https://www.wideroe.no/"
+        "https://www.vestlandfylke.no/"
       ]
     },
     {
@@ -1812,8 +1774,7 @@
       "help": "ARIA attributes must conform to valid values",
       "description": "Ensure all ARIA attributes have valid values",
       "urls": [
-        "https://laringsverkstedet.no/",
-        "https://www.wideroe.no/"
+        "https://laringsverkstedet.no/"
       ]
     },
     {
@@ -1858,7 +1819,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -1878,7 +1838,6 @@
       "urls": [
         "https://www.nettavisen.no/",
         "https://www.nille.no/",
-        "https://www.nordea.no/",
         "https://www.nordrefollo.kommune.no/",
         "https://www.rema.no/",
         "https://www.sarpsborg.com/",
@@ -1910,7 +1869,7 @@
         "https://www.ringerike.kommune.no/",
         "https://bymuseet.no/",
         "https://hudoy.no/",
-        "https://www.utdanningsforbundet.no/"
+        "https://www.tu.no/"
       ]
     },
     {
@@ -1978,6 +1937,7 @@
       "description": "Ensure image alternative is not repeated as text",
       "urls": [
         "https://molde.vgs.no/",
+        "https://www.lydenavradio.no/p4/",
         "https://www.rana.kommune.no/",
         "https://sor-varanger.kommune.no/",
         "https://www.tonsberg.kommune.no/",
@@ -2087,6 +2047,7 @@
         "https://www.bergen.kommune.no/omkommunen/avdelinger/skranevatnet-skole",
         "https://www.solastrandhotel.no/",
         "https://solstrand.com/",
+        "https://www.aftenbladet.no/",
         "https://www.stavanger.kommune.no/",
         "https://www.steinerskolen-stavanger.no/",
         "https://www.danvik.no/",
@@ -2103,11 +2064,9 @@
         "https://www.uloba.no/",
         "https://www.uio.no/",
         "https://www.uis.no/nb",
-        "https://www.utdanningsforbundet.no/",
         "https://vestlia.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -2169,8 +2128,7 @@
       "help": "<li> elements must be contained in a <ul> or <ol>",
       "description": "Ensure <li> elements are used semantically",
       "urls": [
-        "https://www.telenor.no/privat/",
-        "https://www.wideroe.no/"
+        "https://www.telenor.no/privat/"
       ]
     },
     {
@@ -2291,7 +2249,6 @@
       "description": "Ensure [role=\"img\"] and [role=\"image\"] elements have alternative text",
       "urls": [
         "https://www.orklasparebank.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
@@ -2318,7 +2275,8 @@
       "help": "<svg> elements with an img or image role must have alternative text",
       "description": "Ensure <svg> elements with an img, image, graphics-document or graphics-symbol role have accessible text",
       "urls": [
-        "https://www.tronderenergi.no/"
+        "https://www.tronderenergi.no/",
+        "https://www.vg.no/"
       ]
     },
     {

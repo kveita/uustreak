@@ -119,7 +119,6 @@
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
@@ -167,7 +166,6 @@
         "https://www.clasohlson.com/no/",
         "https://colosseumtannlege.no/",
         "https://www.connectbus.no/",
-        "https://cubus.com/no/",
         "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dn.no/",
@@ -182,7 +180,6 @@
         "https://www.helsedirektoratet.no/",
         "https://www.norad.no/",
         "https://www.dt.no/",
-        "https://dressmann.com/no/",
         "https://www.ey.com/no_no",
         "https://www.eidsiva.no/",
         "https://www.eiendomsmegler1.no/",
@@ -311,7 +308,6 @@
         "https://www.unibuss.no/",
         "https://www.uio.no/",
         "https://www.uis.no/nb",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.une.no/",
         "https://www.vg.no/",
@@ -321,7 +317,6 @@
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
         "https://www.vy.no/",
-        "https://www.wideroe.no/",
         "https://alesund.kommune.no/",
         "https://arvoll.osloskolen.no/"
       ]
@@ -392,8 +387,7 @@
         "https://www.udi.no/",
         "https://www.vestlandfylke.no/",
         "https://www.vybuss.no/#!/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -464,7 +458,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -539,7 +532,6 @@
         "https://dns.no/",
         "https://www.helsedirektoratet.no/",
         "https://www.dt.no/",
-        "https://dressmann.com/no/",
         "https://www.ey.com/no_no",
         "https://www.eidsiva.no/",
         "https://www.krogsveen.no/",
@@ -711,7 +703,6 @@
         "https://www.lorenskog.kommune.no/",
         "https://www.nettavisen.no/",
         "https://www.nille.no/",
-        "https://www.nordea.no/",
         "https://www.nordrefollo.kommune.no/",
         "https://www.nordvik.no/",
         "https://www.norled.no/",
@@ -773,7 +764,6 @@
         "https://www.circlek.no/",
         "https://www.clasohlson.com/no/",
         "https://www.connectbus.no/",
-        "https://cubus.com/no/",
         "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dn.no/",
@@ -784,7 +774,7 @@
         "https://www.deloitte.com/no/no.html",
         "https://www.helsedirektoratet.no/",
         "https://www.norad.no/",
-        "https://dressmann.com/no/",
+        "https://www.dt.no/",
         "https://www.eidsiva.no/",
         "https://www.eiendomsmegler1.no/",
         "https://www.elvia.no/",
@@ -836,6 +826,7 @@
         "https://www.solastrandhotel.no/",
         "https://solstrand.com/",
         "https://www.ssb.no/",
+        "https://www.aftenbladet.no/",
         "https://www.stavanger.kommune.no/",
         "https://www.steinerskolen-stavanger.no/",
         "https://bymuseet.no/",
@@ -861,14 +852,12 @@
         "https://www.unibuss.no/",
         "https://www.uio.no/",
         "https://www.uis.no/nb",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.une.no/",
         "https://vestlia.no/",
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -889,7 +878,6 @@
         "https://www.arngren.net/",
         "https://www.biltema.no/",
         "https://www.deloitte.com/no/no.html",
-        "https://dressmann.com/no/",
         "https://www.extra-leker.no/",
         "https://www.hurtigruten.com/nb-no",
         "https://jagassistanse.no/",
@@ -900,8 +888,7 @@
         "https://www.tax-free.no/no/",
         "https://www.unibuss.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -923,6 +910,7 @@
         "https://www.circlek.no/",
         "https://www.clasohlson.com/no/",
         "https://www.connectbus.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dn.no/",
         "https://www.dagsavisen.no/",
@@ -970,7 +958,7 @@
         "https://www.minskole.no/trones",
         "https://www.tronderenergi.no/",
         "https://www.tonsberg.kommune.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://alesund.kommune.no/"
       ]
@@ -1017,7 +1005,6 @@
         "https://dfindconsulting.no/",
         "https://www.helsedirektoratet.no/",
         "https://www.dt.no/",
-        "https://dressmann.com/no/",
         "https://www.ey.com/no_no",
         "https://www.krogsveen.no/",
         "https://www.eika.no/",
@@ -1106,15 +1093,13 @@
         "https://www.uloba.no/",
         "https://www.ung.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://vestlia.no/",
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -1127,8 +1112,8 @@
         "https://www.ba.no/",
         "https://www.biltema.no/",
         "https://www.nordlys.no/",
-        "https://www.blv.no/",
         "https://www.circlek.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -1162,7 +1147,7 @@
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.minskole.no/trones",
         "https://www.tronderenergi.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
@@ -1170,12 +1155,10 @@
       "tag": "EN-9.1.3.1",
       "urls": [
         "https://www.arngren.net/",
-        "https://www.ba.no/",
         "https://www.biltema.no/",
         "https://www.bouvet.no/",
         "https://www.clasohlson.com/no/",
         "https://www.deloitte.com/no/no.html",
-        "https://dressmann.com/no/",
         "https://www.extra-leker.no/",
         "https://flytoget.no/",
         "https://www.hurtigruten.com/nb-no",
@@ -1191,8 +1174,7 @@
         "https://www.unibuss.no/",
         "https://www.vestlandfylke.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -1270,7 +1252,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -1312,7 +1293,6 @@
       "tag": "EN-9.2.4.4",
       "urls": [
         "https://www.arngren.net/",
-        "https://www.budstikka.no/",
         "https://bpa-nord.no/",
         "https://www.bergenkino.no/",
         "https://www.biltema.no/",
@@ -1327,13 +1307,11 @@
         "https://www.ifinnmark.no/",
         "https://www.dn.no/",
         "https://www.dagsavisen.no/",
-        "https://www.dalane-tidende.no/",
         "https://www.dedicare.no/",
         "https://dns.no/",
-        "https://www.dt.no/",
         "https://www.eika.no/",
         "https://www.extra-leker.no/",
-        "https://www.firda.no/",
+        "https://www.f-b.no/",
         "https://hk.no/",
         "https://www.hosle.no/",
         "https://www.alexandra.no/no/framside.aspx",
@@ -1483,10 +1461,8 @@
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
         "https://www.ung.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://vestlia.no/",
-        "https://www.vybuss.no/#!/",
-        "https://www.wideroe.no/"
+        "https://www.vybuss.no/#!/"
       ]
     },
     {
@@ -1498,8 +1474,8 @@
         "https://www.ba.no/",
         "https://www.biltema.no/",
         "https://www.nordlys.no/",
-        "https://www.blv.no/",
         "https://www.circlek.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -1531,7 +1507,6 @@
         "https://www.telia.no/",
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.minskole.no/trones",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
@@ -1547,7 +1522,8 @@
         "https://www.aftenposten.no/",
         "https://flytoget.no/",
         "https://www.fredrikstad.kommune.no/",
-        "https://www.tronderenergi.no/"
+        "https://www.tronderenergi.no/",
+        "https://www.vg.no/"
       ]
     },
     {
@@ -1600,7 +1576,6 @@
         "https://www.bekk.no/",
         "https://www.ba.no/",
         "https://www.nordlys.no/",
-        "https://www.blv.no/",
         "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dalane-tidende.no/",
@@ -1636,6 +1611,7 @@
         "https://www.coop.no/",
         "https://www.clasohlson.com/no/",
         "https://www.connectbus.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -1648,7 +1624,7 @@
         "https://www.ringerike.kommune.no/",
         "https://bymuseet.no/",
         "https://hudoy.no/",
-        "https://www.utdanningsforbundet.no/"
+        "https://www.tu.no/"
       ]
     },
     {
@@ -1719,7 +1695,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -1728,7 +1703,6 @@
       "tag": "RGAA-6.2.1",
       "urls": [
         "https://www.arngren.net/",
-        "https://www.budstikka.no/",
         "https://bpa-nord.no/",
         "https://www.bergenkino.no/",
         "https://www.biltema.no/",
@@ -1743,13 +1717,11 @@
         "https://www.ifinnmark.no/",
         "https://www.dn.no/",
         "https://www.dagsavisen.no/",
-        "https://www.dalane-tidende.no/",
         "https://www.dedicare.no/",
         "https://dns.no/",
-        "https://www.dt.no/",
         "https://www.eika.no/",
         "https://www.extra-leker.no/",
-        "https://www.firda.no/",
+        "https://www.f-b.no/",
         "https://hk.no/",
         "https://www.hosle.no/",
         "https://www.alexandra.no/no/framside.aspx",
@@ -1818,8 +1790,7 @@
         "https://www.tax-free.no/no/",
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.ung.no/",
-        "https://www.vybuss.no/#!/",
-        "https://www.wideroe.no/"
+        "https://www.vybuss.no/#!/"
       ]
     },
     {
@@ -1890,7 +1861,6 @@
         "https://dns.no/",
         "https://www.helsedirektoratet.no/",
         "https://www.dt.no/",
-        "https://dressmann.com/no/",
         "https://www.ey.com/no_no",
         "https://www.krogsveen.no/",
         "https://www.experis.no/",
@@ -1995,12 +1965,10 @@
       "tag": "RGAA-9.3.1",
       "urls": [
         "https://www.arngren.net/",
-        "https://www.ba.no/",
         "https://www.biltema.no/",
         "https://www.bouvet.no/",
         "https://www.clasohlson.com/no/",
         "https://www.deloitte.com/no/no.html",
-        "https://dressmann.com/no/",
         "https://www.extra-leker.no/",
         "https://flytoget.no/",
         "https://www.hurtigruten.com/nb-no",
@@ -2015,8 +1983,7 @@
         "https://www.unibuss.no/",
         "https://www.vestlandfylke.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -2074,7 +2041,6 @@
         "https://dfindconsulting.no/",
         "https://www.helsedirektoratet.no/",
         "https://www.dt.no/",
-        "https://dressmann.com/no/",
         "https://www.ey.com/no_no",
         "https://www.krogsveen.no/",
         "https://www.eika.no/",
@@ -2194,7 +2160,6 @@
         "https://www.uloba.no/",
         "https://www.ung.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
@@ -2203,7 +2168,6 @@
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
         "https://www.vy.no/",
-        "https://www.wideroe.no/",
         "https://arvoll.osloskolen.no/"
       ]
     },
@@ -2304,7 +2268,7 @@
         "https://www.tronderenergi.no/",
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://vestlia.no/",
         "https://www.vybuss.no/#!/"
@@ -2400,7 +2364,7 @@
         "https://www.tronderenergi.no/",
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://vestlia.no/"
       ]
@@ -2417,6 +2381,7 @@
         "https://www.coop.no/",
         "https://www.clasohlson.com/no/",
         "https://www.connectbus.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -2429,7 +2394,7 @@
         "https://www.ringerike.kommune.no/",
         "https://bymuseet.no/",
         "https://hudoy.no/",
-        "https://www.utdanningsforbundet.no/"
+        "https://www.tu.no/"
       ]
     },
     {
@@ -2476,6 +2441,7 @@
         "https://www.coop.no/",
         "https://www.clasohlson.com/no/",
         "https://www.connectbus.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -2488,7 +2454,7 @@
         "https://www.ringerike.kommune.no/",
         "https://bymuseet.no/",
         "https://hudoy.no/",
-        "https://www.utdanningsforbundet.no/"
+        "https://www.tu.no/"
       ]
     },
     {
@@ -2566,7 +2532,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -2694,8 +2659,8 @@
         "https://www.ba.no/",
         "https://www.biltema.no/",
         "https://www.nordlys.no/",
-        "https://www.blv.no/",
         "https://www.circlek.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -2729,7 +2694,7 @@
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.minskole.no/trones",
         "https://www.tronderenergi.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
@@ -2742,7 +2707,7 @@
         "https://www.ba.no/",
         "https://www.biltema.no/",
         "https://www.nordlys.no/",
-        "https://www.blv.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -2894,7 +2859,6 @@
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
@@ -2913,8 +2877,8 @@
         "https://www.ba.no/",
         "https://www.biltema.no/",
         "https://www.nordlys.no/",
-        "https://www.blv.no/",
         "https://www.circlek.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -2948,7 +2912,7 @@
         "https://tromsdalen.tromsoskolen.no/",
         "https://www.minskole.no/trones",
         "https://www.tronderenergi.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
@@ -2956,12 +2920,10 @@
       "tag": "wcag131",
       "urls": [
         "https://www.arngren.net/",
-        "https://www.ba.no/",
         "https://www.biltema.no/",
         "https://www.bouvet.no/",
         "https://www.clasohlson.com/no/",
         "https://www.deloitte.com/no/no.html",
-        "https://dressmann.com/no/",
         "https://www.extra-leker.no/",
         "https://flytoget.no/",
         "https://www.hurtigruten.com/nb-no",
@@ -2977,8 +2939,7 @@
         "https://www.unibuss.no/",
         "https://www.vestlandfylke.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -3056,7 +3017,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -3098,7 +3058,6 @@
       "tag": "wcag244",
       "urls": [
         "https://www.arngren.net/",
-        "https://www.budstikka.no/",
         "https://bpa-nord.no/",
         "https://www.bergenkino.no/",
         "https://www.biltema.no/",
@@ -3113,13 +3072,11 @@
         "https://www.ifinnmark.no/",
         "https://www.dn.no/",
         "https://www.dagsavisen.no/",
-        "https://www.dalane-tidende.no/",
         "https://www.dedicare.no/",
         "https://dns.no/",
-        "https://www.dt.no/",
         "https://www.eika.no/",
         "https://www.extra-leker.no/",
-        "https://www.firda.no/",
+        "https://www.f-b.no/",
         "https://hk.no/",
         "https://www.hosle.no/",
         "https://www.alexandra.no/no/framside.aspx",
@@ -3197,7 +3154,6 @@
         "https://dns.no/",
         "https://www.helsedirektoratet.no/",
         "https://www.dt.no/",
-        "https://dressmann.com/no/",
         "https://www.eika.no/",
         "https://www.extra-leker.no/",
         "https://www.fagforbundet.no/",
@@ -3273,13 +3229,12 @@
         "https://www.uloba.no/",
         "https://www.ung.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
+        "https://www.vg.no/",
         "https://www.vestlandfylke.no/",
         "https://vestlia.no/",
         "https://www.vitusapotek.no/",
         "https://www.vybuss.no/#!/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -3351,7 +3306,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.udi.no/",
         "https://www.vg.no/",
         "https://vestlia.no/",
@@ -3467,10 +3421,8 @@
         "https://www.tonsberg.kommune.no/",
         "https://www.uloba.no/",
         "https://www.ung.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://vestlia.no/",
-        "https://www.vybuss.no/#!/",
-        "https://www.wideroe.no/"
+        "https://www.vybuss.no/#!/"
       ]
     }
   ],
@@ -3517,8 +3469,7 @@
         "https://www.nordlandsmuseet.no/hjem",
         "https://www.uloba.no/",
         "https://www.udi.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -3526,16 +3477,14 @@
       "help": "ARIA commands must have an accessible name",
       "description": "Ensure every ARIA button, link and menuitem has an accessible name",
       "urls": [
-        "https://www.budstikka.no/",
         "https://www.atea.no/",
         "https://www.ba.no/",
         "https://www.nordlys.no/",
-        "https://www.blv.no/",
         "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dalane-tidende.no/",
-        "https://www.dt.no/",
         "https://www.firda.no/",
+        "https://www.f-b.no/",
         "https://www.nettavisen.no/",
         "https://www.tu.no/"
       ]
@@ -3583,8 +3532,7 @@
       "urls": [
         "https://www.coop.no/",
         "https://www.capgemini.com/no-no/",
-        "https://www.manpower.no/nb",
-        "https://www.wideroe.no/"
+        "https://www.manpower.no/nb"
       ]
     },
     {
@@ -3592,7 +3540,6 @@
       "help": "Certain ARIA roles must contain particular children",
       "description": "Ensure elements with an ARIA role that require child roles contain them",
       "urls": [
-        "https://www.ba.no/",
         "https://www.bouvet.no/",
         "https://www.clasohlson.com/no/",
         "https://www.extra-leker.no/",
@@ -3600,8 +3547,7 @@
         "https://www.sarpsborg.com/",
         "https://www.solastrandhotel.no/",
         "https://www.nordlandsmuseet.no/hjem",
-        "https://www.vestlandfylke.no/",
-        "https://www.wideroe.no/"
+        "https://www.vestlandfylke.no/"
       ]
     },
     {
@@ -3610,8 +3556,7 @@
       "description": "Ensure elements with an ARIA role that require parent roles are contained by them",
       "urls": [
         "https://www.extra-leker.no/",
-        "https://www.hurtigruten.com/nb-no",
-        "https://www.wideroe.no/"
+        "https://www.hurtigruten.com/nb-no"
       ]
     },
     {
@@ -3630,8 +3575,7 @@
       "urls": [
         "https://www.coop.no/",
         "https://www.helsedirektoratet.no/",
-        "https://laringsverkstedet.no/",
-        "https://www.wideroe.no/"
+        "https://laringsverkstedet.no/"
       ]
     },
     {
@@ -3733,7 +3677,6 @@
         "https://www.minskole.no/trones",
         "https://www.uloba.no/",
         "https://www.unibuss.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vg.no/",
         "https://vestlia.no/"
       ]
@@ -3756,13 +3699,11 @@
         "https://www.nordlys.no/",
         "https://www.blv.no/",
         "https://www.coop.no/",
-        "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.eika.no/",
         "https://www.museumnord.no/vare-museer/lofotr-vikingmuseum/",
         "https://www.nettavisen.no/",
         "https://www.nille.no/",
-        "https://www.nordea.no/",
         "https://www.nordrefollo.kommune.no/",
         "https://www.rema.no/",
         "https://www.sarpsborg.com/",
@@ -3807,6 +3748,7 @@
         "https://www.coop.no/",
         "https://www.clasohlson.com/no/",
         "https://www.connectbus.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -3819,7 +3761,7 @@
         "https://www.ringerike.kommune.no/",
         "https://bymuseet.no/",
         "https://hudoy.no/",
-        "https://www.utdanningsforbundet.no/"
+        "https://www.tu.no/"
       ]
     },
     {
@@ -3897,7 +3839,7 @@
         "https://www.ba.no/",
         "https://www.biltema.no/",
         "https://www.nordlys.no/",
-        "https://www.blv.no/",
+        "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dagsavisen.no/",
         "https://www.dalane-tidende.no/",
@@ -3943,6 +3885,7 @@
         "https://jysk.no/",
         "https://www.landkreditt.no/",
         "https://molde.vgs.no/",
+        "https://www.lydenavradio.no/p4/",
         "https://www.rana.kommune.no/",
         "https://sor-varanger.kommune.no/",
         "https://www.tonsberg.kommune.no/",
@@ -4125,7 +4068,6 @@
         "https://www.capgemini.com/no-no/",
         "https://www.circlek.no/",
         "https://www.clasohlson.com/no/",
-        "https://cubus.com/no/",
         "https://www.dagbladet.no/",
         "https://www.ifinnmark.no/",
         "https://www.dn.no/",
@@ -4135,7 +4077,6 @@
         "https://www.dedicare.no/",
         "https://www.helsedirektoratet.no/",
         "https://www.norad.no/",
-        "https://dressmann.com/no/",
         "https://www.eidsiva.no/",
         "https://www.elvia.no/",
         "https://sporty.no/",
@@ -4167,6 +4108,7 @@
         "https://www.bergen.kommune.no/omkommunen/avdelinger/skranevatnet-skole",
         "https://www.solastrandhotel.no/",
         "https://solstrand.com/",
+        "https://www.aftenbladet.no/",
         "https://www.stavanger.kommune.no/",
         "https://www.steinerskolen-stavanger.no/",
         "https://www.danvik.no/",
@@ -4183,11 +4125,9 @@
         "https://www.uloba.no/",
         "https://www.uio.no/",
         "https://www.uis.no/nb",
-        "https://www.utdanningsforbundet.no/",
         "https://vestlia.no/",
         "https://www.vitusapotek.no/",
-        "https://www.vy.no/",
-        "https://www.wideroe.no/"
+        "https://www.vy.no/"
       ]
     },
     {
@@ -4205,7 +4145,6 @@
       "description": "Ensure links have discernible text",
       "urls": [
         "https://www.arngren.net/",
-        "https://www.budstikka.no/",
         "https://bpa-nord.no/",
         "https://www.bergenkino.no/",
         "https://www.biltema.no/",
@@ -4220,13 +4159,11 @@
         "https://www.ifinnmark.no/",
         "https://www.dn.no/",
         "https://www.dagsavisen.no/",
-        "https://www.dalane-tidende.no/",
         "https://www.dedicare.no/",
         "https://dns.no/",
-        "https://www.dt.no/",
         "https://www.eika.no/",
         "https://www.extra-leker.no/",
-        "https://www.firda.no/",
+        "https://www.f-b.no/",
         "https://hk.no/",
         "https://www.hosle.no/",
         "https://www.alexandra.no/no/framside.aspx",
@@ -4274,7 +4211,6 @@
       "urls": [
         "https://www.arngren.net/",
         "https://www.deloitte.com/no/no.html",
-        "https://dressmann.com/no/",
         "https://www.extra-leker.no/",
         "https://www.hurtigruten.com/nb-no",
         "https://www.landkreditt.no/",
@@ -4293,8 +4229,7 @@
         "https://www.biltema.no/",
         "https://www.extra-leker.no/",
         "https://jagassistanse.no/",
-        "https://www.telenor.no/privat/",
-        "https://www.wideroe.no/"
+        "https://www.telenor.no/privat/"
       ]
     },
     {
@@ -4346,7 +4281,7 @@
         "https://www.askvoll.kommune.no/",
         "https://www.bergenkino.no/",
         "https://www.connectbus.no/",
-        "https://cubus.com/no/",
+        "https://www.dt.no/",
         "https://hammerfest.kommune.no/",
         "https://www.haugesund.kommune.no/",
         "https://www.kristiansand.kommune.no/",
@@ -4424,7 +4359,6 @@
         "https://dns.no/",
         "https://www.helsedirektoratet.no/",
         "https://www.dt.no/",
-        "https://dressmann.com/no/",
         "https://www.ey.com/no_no",
         "https://www.krogsveen.no/",
         "https://www.experis.no/",
@@ -4534,7 +4468,6 @@
         "https://www.haugesund-sparebank.no/",
         "https://www.museumnord.no/vare-museer/lofotr-vikingmuseum/",
         "https://www.orklasparebank.no/",
-        "https://www.utdanningsforbundet.no/",
         "https://www.vestlandfylke.no/"
       ]
     },
@@ -4569,7 +4502,8 @@
         "https://www.aftenposten.no/",
         "https://flytoget.no/",
         "https://www.fredrikstad.kommune.no/",
-        "https://www.tronderenergi.no/"
+        "https://www.tronderenergi.no/",
+        "https://www.vg.no/"
       ]
     },
     {

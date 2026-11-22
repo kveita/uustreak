@@ -1,287 +1,252 @@
-./
 ./daily_summary.json
 ./daily_summary_part_0.json
 ./daily_summary_part_1.json
-./violations-Aberia AS-2026-11-22T04-00-35_311Z-count-6.json
-./violations-Accenture Norge-2026-11-22T04-00-49_251Z-count-1.json
-./violations-Adecco Norge AS-2026-11-22T04-01-03_848Z-count-5.json
-./violations-Adresseavisen AS-2026-11-22T04-01-22_016Z-count-9.json
-./violations-Aftenposten AS-2026-11-22T04-01-36_148Z-count-2.json
-./violations-Agder fylkeskommune-2026-11-22T04-01-51_996Z-count-1.json
-./violations-Agderposten AS-2026-11-22T04-02-09_716Z-count-4.json
-./violations-Akershus fylkeskommune-2026-11-22T04-02-27_341Z-count-1.json
-./violations-Aktiv Eiendomsmegling AS-2026-11-22T04-02-43_380Z-count-3.json
-./violations-Aleris Helse AS-2026-11-22T04-02-55_946Z-count-0.json
-./violations-Alta ungdomsskole-2026-11-22T04-03-10_594Z-count-1.json
-./violations-Amalie Skram videregående skole-2026-11-22T04-03-24_897Z-count-4.json
-./violations-Arbeids- og velferdsetaten-2026-11-22T04-03-38_426Z-count-1.json
-./violations-Arbeidstilsynet-2026-11-22T04-03-47_948Z-SKIPPED.json
-./violations-Arendal kommune-2026-11-22T04-04-03_885Z-count-1.json
-./violations-Arkitektur og designhøyskolen i Oslo-2026-11-22T04-04-18_506Z-count-0.json
-./violations-Arngren-2026-11-22T04-04-40_519Z-count-6.json
-./violations-Asker kommune-2026-11-22T04-04-51_073Z-SKIPPED.json
-./violations-Asker og Bærum Budstikke AS-2026-11-22T04-05-07_780Z-count-9.json
-./violations-Askvoll kommune-2026-11-22T04-05-23_074Z-count-3.json
-./violations-Assistermeg AS-2026-11-22T04-05-39_866Z-count-0.json
-./violations-Atea Norge-2026-11-22T04-05-56_676Z-count-5.json
-./violations-BKK AS-2026-11-22T04-06-10_890Z-count-4.json
-./violations-BN Bank ASA-2026-11-22T04-06-24_145Z-count-4.json
-./violations-BPA Nord-2026-11-22T04-06-39_390Z-count-1.json
-./violations-Bank Norwegian AS-2026-11-22T04-06-52_812Z-count-2.json
-./violations-Barne-, ungdoms-, og familiedirektoratet-2026-11-22T04-07-07_232Z-count-1.json
-./violations-Bekk-2026-11-22T04-07-22_220Z-count-1.json
-./violations-Bergen Kino AS-2026-11-22T04-07-49_929Z-count-8.json
-./violations-Bergen Røde Kors Sykehjem AS-2026-11-22T04-08-05_384Z-count-1.json
-./violations-Bergen kommune-2026-11-22T04-08-19_899Z-count-0.json
-./violations-Bergens Tidende AS-2026-11-22T04-08-33_899Z-count-1.json
-./violations-Bergensavisen AS-2026-11-22T04-08-54_447Z-count-9.json
-./violations-Best Western AS-2026-11-22T04-09-09_257Z-count-2.json
-./violations-Biltema AS-2026-11-22T04-09-28_066Z-count-11.json
-./violations-Bladet Nordlys AS-2026-11-22T04-09-46_510Z-count-10.json
-./violations-Bladet Vesterålen AS-2026-11-22T04-10-04_111Z-count-9.json
-./violations-Bodø videregående skole-2026-11-22T04-10-19_216Z-count-2.json
-./violations-Bouvet Norge-2026-11-22T04-10-33_762Z-count-6.json
-./violations-Breidablikk ungdomsskole-2026-11-22T04-10-49_536Z-count-2.json
-./violations-Byggmakker-2026-11-22T04-10-58_833Z-SKIPPED.json
-./violations-Bærum kommune-2026-11-22T04-11-06_941Z-SKIPPED.json
-./violations-COOP Norge SA-2026-11-22T04-11-21_453Z-count-5.json
-./violations-Capgemini Norge-2026-11-22T04-11-35_515Z-count-8.json
-./violations-Circle K AS-2026-11-22T04-11-51_524Z-count-7.json
-./violations-Clas Ohlson AS-2026-11-22T04-12-10_234Z-count-7.json
-./violations-Color Line AS-2026-11-22T04-12-20_644Z-SKIPPED.json
-./violations-Colosseumklinikken AS-2026-11-22T04-12-35_174Z-count-2.json
-./violations-Connect Bus AS-2026-11-22T04-12-47_785Z-count-4.json
-./violations-Cubus AS-2026-11-22T04-13-00_509Z-count-2.json
-./violations-DNB Bank ASA-2026-11-22T04-13-13_781Z-count-0.json
-./violations-Dagbladet AS-2026-11-22T04-13-31_530Z-count-6.json
-./violations-Dagbladet Finnmarken AS-2026-11-22T04-13-49_111Z-count-9.json
-./violations-Dagens Næringsliv AS-2026-11-22T04-14-06_391Z-count-7.json
-./violations-Dagsavisen AS-2026-11-22T04-14-41_792Z-count-9.json
-./violations-Dalane Tidende AS-2026-11-22T04-15-01_674Z-count-9.json
-./violations-Danske Bank AS-2026-11-22T04-15-15_691Z-count-1.json
-./violations-De Bergenske AS-2026-11-22T04-15-30_644Z-count-3.json
-./violations-Dedicare AS-2026-11-22T04-15-44_003Z-count-9.json
-./violations-Deloitte Norge-2026-11-22T04-16-07_847Z-count-4.json
-./violations-Den Nationale Scene AS-2026-11-22T04-16-22_247Z-count-5.json
-./violations-Departementenes sikkerhets- og serviceorganisasjon-2026-11-22T04-16-36_088Z-count-0.json
-./violations-Dfind Consulting-2026-11-22T04-16-51_655Z-count-2.json
-./violations-Digitaliseringsdirektoratet-2026-11-22T04-17-06_858Z-count-0.json
-./violations-Direktoratet for e-helse-2026-11-22T04-17-20_394Z-count-3.json
-./violations-Direktoratet for utviklingssamarbeid-2026-11-22T04-17-34_380Z-count-3.json
-./violations-Drammens Tidende AS-2026-11-22T04-17-53_251Z-count-8.json
-./violations-Dressmann AS-2026-11-22T04-18-07_040Z-count-3.json
-./violations-EY-2026-11-22T04-18-21_622Z-count-2.json
-./violations-Eidsiva Bredbånd AS-2026-11-22T04-18-35_459Z-count-6.json
-./violations-Eiendomsmegler 1 AS-2026-11-22T04-18-49_008Z-count-1.json
-./violations-Eiendomsmegler Vest AS-2026-11-22T04-18-57_880Z-SKIPPED.json
-./violations-Eiendomsmelger Krogsveen AS-2026-11-22T04-19-11_718Z-count-2.json
-./violations-Eika Gruppen AS-2026-11-22T04-19-28_963Z-count-2.json
-./violations-Elkjøp AS-2026-11-22T04-19-37_074Z-SKIPPED.json
-./violations-Elvia AS-2026-11-22T04-19-50_767Z-count-4.json
-./violations-Experis AS-2026-11-22T04-20-05_667Z-count-1.json
-./violations-Extra Leker Butikker AS-2026-11-22T04-20-21_385Z-count-9.json
-./violations-Fagerlund skole-2026-11-22T04-20-35_750Z-count-0.json
-./violations-Fagforbundet-2026-11-22T04-20-50_364Z-count-3.json
-./violations-Family Sports Club AS-2026-11-22T04-21-06_680Z-count-5.json
-./violations-Fana Sparebank-2026-11-22T04-21-20_049Z-count-4.json
-./violations-Farnes skule-2026-11-22T04-21-34_928Z-count-3.json
-./violations-Fellesforbundet-2026-11-22T04-21-49_802Z-count-3.json
-./violations-Fevik skole-2026-11-22T04-22-05_076Z-count-2.json
-./violations-Finnmarkssykehuset HF-2026-11-22T04-22-19_208Z-count-1.json
-./violations-Firda Media AS-2026-11-22T04-22-37_630Z-count-9.json
-./violations-First Hotels AS-2026-11-22T04-22-53_841Z-count-1.json
-./violations-Fjord1 ASA-2026-11-22T04-23-08_125Z-count-2.json
-./violations-Flytoget AS-2026-11-22T04-23-42_600Z-count-7.json
-./violations-Forsvaret-2026-11-22T04-23-57_211Z-count-1.json
-./violations-Fredrik II videregående skole-2026-11-22T04-24-13_733Z-count-1.json
-./violations-Fredriksstad Blad AS-2026-11-22T04-24-31_532Z-count-7.json
-./violations-Fredrikstad kommune-2026-11-22T04-24-51_685Z-count-4.json
-./violations-Frende Skadeforsikring AS-2026-11-22T04-25-06_215Z-count-3.json
-./violations-Fresh Fitness AS-2026-11-22T04-25-21_876Z-count-0.json
-./violations-Fylkesmannen i Oslo og Akershus-2026-11-22T04-25-36_201Z-count-0.json
-./violations-Fürst Med-Lab AS-2026-11-22T04-25-50_049Z-count-1.json
-./violations-Hamar kommune-2026-11-22T04-26-01_612Z-SKIPPED.json
-./violations-Hammerfest kommune-2026-11-22T04-26-16_771Z-count-4.json
-./violations-Handel og Kontor i Norge-2026-11-22T04-26-31_833Z-count-5.json
-./violations-Handelsbanken-2026-11-22T04-26-49_355Z-count-0.json
-./violations-Harstad kommune-2026-11-22T04-27-05_038Z-count-0.json
-./violations-Haugesund Sparebank-2026-11-22T04-27-21_927Z-count-1.json
-./violations-Haugesund kommune-2026-11-22T04-27-37_862Z-count-3.json
-./violations-Helse Bergen HF-2026-11-22T04-27-52_716Z-count-1.json
-./violations-Helsedirektoratet-2026-11-22T04-28-06_354Z-count-3.json
-./violations-Hosle skole-2026-11-22T04-28-21_531Z-count-5.json
-./violations-Hotel Alexandra AS-2026-11-22T04-28-36_269Z-count-10.json
-./violations-Humana Helse AS-2026-11-22T04-28-51_735Z-count-0.json
-./violations-Hurtigruten AS-2026-11-22T04-29-05_790Z-count-4.json
-./violations-Husbanken-2026-11-22T04-29-19_943Z-count-0.json
-./violations-Høgskulen på Vestlandet-2026-11-22T04-29-33_327Z-count-3.json
-./violations-If Skadeforsikring NUF-2026-11-22T04-29-46_961Z-count-3.json
-./violations-Inklud-2026-11-22T04-30-00_409Z-count-0.json
-./violations-Ishavsbyen videregående skole-2026-11-22T04-30-19_565Z-count-2.json
-./violations-Itera-2026-11-22T04-30-32_829Z-count-5.json
-./violations-JAG Assistanse AS-2026-11-22T04-30-47_877Z-count-8.json
-./violations-Jevnaker ungdomsskole-2026-11-22T04-31-02_700Z-count-0.json
-./violations-Jobzone Norge AS-2026-11-22T04-31-15_974Z-count-6.json
-./violations-Jotunheimen og Valdresruten Bilselskap AS-2026-11-22T04-31-31_715Z-count-6.json
-./violations-Jysk AS-2026-11-22T04-31-45_905Z-count-3.json
-./violations-KLP Banken AS-2026-11-22T04-32-01_393Z-count-0.json
-./violations-KappAhl AS-2026-11-22T04-32-09_397Z-SKIPPED.json
-./violations-Karmøy kommune-2026-11-22T04-32-24_642Z-count-2.json
-./violations-Kid Interiør AS-2026-11-22T04-32-33_148Z-SKIPPED.json
-./violations-KildeGruppen AS-2026-11-22T04-32-46_751Z-count-1.json
-./violations-Knowit Norge-2026-11-22T04-32-55_864Z-SKIPPED.json
-./violations-Komplett Services AS-2026-11-22T04-33-11_012Z-count-5.json
-./violations-Kongsberg kommune-2026-11-22T04-33-24_828Z-count-0.json
-./violations-Kragerø skole-2026-11-22T04-33-41_296Z-count-3.json
-./violations-Kreftforeningen-2026-11-22T04-33-57_278Z-count-4.json
-./violations-Kriminalomsorgsdirektoratet-2026-11-22T04-34-09_612Z-count-0.json
-./violations-Kristiansand Dyrepark AS-2026-11-22T04-34-24_761Z-count-4.json
-./violations-Kristiansand kommune-2026-11-22T04-34-41_023Z-count-3.json
-./violations-Krokstad skole-2026-11-22T04-34-49_628Z-SKIPPED.json
-./violations-Kuben videregående skole-2026-11-22T04-35-06_155Z-count-5.json
-./violations-Kvadraturen skolesenter-2026-11-22T04-35-22_423Z-count-3.json
-./violations-LO - Landsorganisasjonen i Norge-2026-11-22T04-35-36_056Z-count-3.json
-./violations-Landbruksdirektoratet-2026-11-22T04-35-49_170Z-count-1.json
-./violations-Landkreditt Bank AS-2026-11-22T04-36-04_125Z-count-7.json
-./violations-Lillestrøm kommune-2026-11-22T04-36-20_174Z-count-0.json
-./violations-Lofotr Vikingmuseum AS-2026-11-22T04-36-36_435Z-count-9.json
-./violations-Lyse Elnett AS-2026-11-22T04-36-47_979Z-SKIPPED.json
-./violations-Læringsverkstedet AS-2026-11-22T04-00-44_897Z-count-7.json
-./violations-Lørenskog kommune-2026-11-22T04-01-00_102Z-count-3.json
-./violations-Manpower AS-2026-11-22T04-01-14_098Z-count-5.json
-./violations-Mattilsynet-2026-11-22T04-01-28_080Z-count-0.json
-./violations-Mediehuset Nettavisen AS-2026-11-22T04-01-44_603Z-count-9.json
-./violations-Molde kommune-2026-11-22T04-01-59_019Z-count-3.json
-./violations-Molde videregående skole-2026-11-22T04-02-13_500Z-count-1.json
-./violations-Museene i Sør-Trøndelag AS-2026-11-22T04-02-26_623Z-count-1.json
-./violations-NITO - Norges ingeniør- og teknologiorganisasjon-2026-11-22T04-02-38_763Z-count-0.json
-./violations-Nille AS-2026-11-22T04-02-53_040Z-count-7.json
-./violations-Nord studentsamskipnad-2026-11-22T04-03-06_396Z-count-0.json
-./violations-Nord universitet-2026-11-22T04-03-19_641Z-count-0.json
-./violations-Nordea Bank AB-2026-11-22T04-03-32_676Z-count-2.json
-./violations-Nordic Choice Hotels-2026-11-22T04-03-45_365Z-count-1.json
-./violations-Nordlandsnett AS-2026-11-22T04-03-50_525Z-FAILED.json
-./violations-Nordre Follo kommune-2026-11-22T04-04-05_643Z-count-1.json
-./violations-Nordvik & Partners Eiendomsmegling AS-2026-11-22T04-04-20_508Z-count-4.json
-./violations-Norefjell Ski & Spa AS-2026-11-22T04-04-33_112Z-count-2.json
-./violations-Norges KFUK-KFUM-2026-11-22T04-04-53_506Z-count-4.json
-./violations-Norges Røde Kors-2026-11-22T04-05-02_257Z-SKIPPED.json
-./violations-Norges forskningsråd-2026-11-22T04-05-15_805Z-count-4.json
-./violations-Norges idrettshøgskole-2026-11-22T04-05-30_070Z-count-0.json
-./violations-Norgesbuss AS-2026-11-22T04-05-45_164Z-count-4.json
-./violations-Norgesnett AS-2026-11-22T04-06-00_876Z-count-3.json
-./violations-Norled AS-2026-11-22T04-06-13_334Z-count-2.json
-./violations-Norsk Rikskringkasting AS-2026-11-22T04-06-37_509Z-count-0.json
-./violations-Norsk Sykepleierforbund-2026-11-22T04-06-51_004Z-count-0.json
-./violations-Norsk pasientskadeerstatning-2026-11-22T04-07-04_572Z-count-1.json
-./violations-Norwegian Air Shuttle ASA-2026-11-22T04-07-12_168Z-SKIPPED.json
-./violations-Nøkleby skole-2026-11-22T04-07-26_066Z-count-3.json
-./violations-OBOS Eiendomsmeglere AS-2026-11-22T04-07-39_566Z-count-0.json
-./violations-Oppegård kommune-2026-11-22T04-07-53_724Z-count-1.json
-./violations-Orkla Sparebank-2026-11-22T04-08-09_370Z-count-1.json
-./violations-Oslo Nye Teater AS-2026-11-22T04-08-22_434Z-count-4.json
-./violations-Oslo universitetssykehus HF-2026-11-22T04-08-38_507Z-count-1.json
-./violations-P4 Radio AS-2026-11-22T04-08-52_688Z-count-7.json
-./violations-Panorama Eiendomsmegling AS-2026-11-22T04-09-05_912Z-count-2.json
-./violations-Plantasjen AS-2026-11-22T04-09-15_864Z-SKIPPED.json
-./violations-Politiet-2026-11-22T04-09-28_256Z-count-1.json
-./violations-Porsgrunn kommune-2026-11-22T04-09-41_727Z-count-0.json
-./violations-Rana kommune-2026-11-22T04-09-56_735Z-count-3.json
-./violations-Redd Barna-2026-11-22T04-10-09_646Z-count-2.json
-./violations-Registerenheten i Brønnøysund-2026-11-22T04-10-23_864Z-count-0.json
-./violations-Rema 1000-2026-11-22T04-10-36_716Z-count-5.json
-./violations-Riksteatret-2026-11-22T04-10-50_353Z-count-3.json
-./violations-Rikstv AS-2026-11-22T04-11-04_082Z-count-1.json
-./violations-Ringerike kommune-2026-11-22T04-11-19_815Z-count-5.json
-./violations-Røde Kors Sentrene AS-2026-11-22T04-11-28_991Z-SKIPPED.json
-./violations-SAS - Scandinavian Airlines System-2026-11-22T04-11-36_934Z-SKIPPED.json
-./violations-SEB - Skandinaviska Enskilda Banken NUF-2026-11-22T04-11-51_096Z-count-1.json
-./violations-Sandefjord videregående skole-2026-11-22T04-12-09_307Z-count-1.json
-./violations-Sandnes kommune-2026-11-22T04-12-23_409Z-count-2.json
-./violations-Sarpsborg kommune-2026-11-22T04-12-37_346Z-count-6.json
-./violations-Sbanken ASA-2026-11-22T04-12-50_832Z-count-0.json
-./violations-Scandic Hotels AS-2026-11-22T04-12-59_047Z-SKIPPED.json
-./violations-Skadberg skole-2026-11-22T04-13-12_833Z-count-2.json
-./violations-Skagen AS-2026-11-22T04-13-26_595Z-count-4.json
-./violations-Skatteetaten-2026-11-22T04-13-42_699Z-count-0.json
-./violations-Skranevatnet skole-2026-11-22T04-13-59_283Z-count-1.json
-./violations-Sola Strand Hotel-2026-11-22T04-14-11_718Z-count-3.json
-./violations-Solstrand Hotel & Bad AS-2026-11-22T04-14-24_925Z-count-7.json
-./violations-Sopra Steria Norge-2026-11-22T04-14-39_973Z-count-0.json
-./violations-Sparebank 1 DA-2026-11-22T04-14-53_551Z-count-3.json
-./violations-St. Olavs hospital HF-2026-11-22T04-15-07_001Z-count-1.json
-./violations-Statens lånekasse for utdanning-2026-11-22T04-15-20_556Z-count-2.json
-./violations-Statens pensjonskasse-2026-11-22T04-15-32_065Z-SKIPPED.json
-./violations-Statens vegvesen-2026-11-22T04-15-46_777Z-count-0.json
-./violations-Statistisk sentralbyrå-2026-11-22T04-16-00_834Z-count-1.json
-./violations-Statped-2026-11-22T04-16-13_504Z-count-1.json
-./violations-Stavanger Aftenblad AS-2026-11-22T04-16-27_658Z-count-3.json
-./violations-Stavanger Turistforening-2026-11-22T04-16-36_586Z-SKIPPED.json
-./violations-Stavanger kommune-2026-11-22T04-16-49_849Z-count-2.json
-./violations-Steinerskolen i Stavanger-2026-11-22T04-17-03_386Z-count-4.json
-./violations-Steinkjer videregående skole-2026-11-22T04-17-13_008Z-SKIPPED.json
-./violations-Stiftelsen Bymuseet i Bergen-2026-11-22T04-17-27_815Z-count-8.json
-./violations-Stiftelsen Danvik-2026-11-22T04-17-40_180Z-count-3.json
-./violations-Stiftelsen Flyktninghjelpen-2026-11-22T04-17-53_457Z-count-3.json
-./violations-Stiftelsen Handelshøyskolen BI-2026-11-22T04-18-07_293Z-count-1.json
-./violations-Stiftelsen Hudøy-2026-11-22T04-18-32_233Z-count-5.json
-./violations-Stiftelsen Lillehammer Museum-2026-11-22T04-18-45_045Z-count-2.json
-./violations-Stiftelsen Nasjonalmuseet for Kunst-2026-11-22T04-18-58_274Z-count-4.json
-./violations-Stiftelsen Norlandsmuseet-2026-11-22T04-19-12_356Z-count-4.json
-./violations-Stiftelsen norsk teknisk museum-2026-11-22T04-19-27_811Z-count-8.json
-./violations-Storebrand ASA-2026-11-22T04-19-40_902Z-count-1.json
-./violations-Stormberg AS-2026-11-22T04-19-54_328Z-count-6.json
-./violations-Stortinget-2026-11-22T04-20-11_110Z-count-1.json
-./violations-Strindheim skole-2026-11-22T04-20-25_744Z-count-0.json
-./violations-Studentsamskipnaden i Agder-2026-11-22T04-20-39_154Z-count-0.json
-./violations-Studentsamskipnaden i Innlandet-2026-11-22T04-20-54_119Z-count-4.json
-./violations-Studentsamskipnaden på Vestlandet-2026-11-22T04-21-07_107Z-count-2.json
-./violations-Sunnaas sykehus HF-2026-11-22T04-21-20_475Z-count-1.json
-./violations-Sunnmørsposten AS-2026-11-22T04-21-37_012Z-count-7.json
-./violations-Sykehuset Innlandet HF-2026-11-22T04-21-49_957Z-count-1.json
-./violations-Synsam Norge AS-2026-11-22T04-22-05_298Z-count-1.json
-./violations-Sør-Varanger kommune-2026-11-22T04-22-22_538Z-count-2.json
-./violations-Tannhelse Rogaland FKF-2026-11-22T04-22-35_130Z-count-4.json
-./violations-Tekna - Teknisk- naturvitenskapelig forening-2026-11-22T04-22-44_249Z-SKIPPED.json
-./violations-Teknisk Ukeblad Media AS-2026-11-22T04-23-12_652Z-count-8.json
-./violations-Telenor ASA-2026-11-22T04-23-27_983Z-count-4.json
-./violations-Telia Norge AS-2026-11-22T04-23-42_360Z-count-3.json
-./violations-The Thief Hotel AS-2026-11-22T04-23-58_828Z-count-4.json
-./violations-Thon Hotels AS-2026-11-22T04-24-17_243Z-count-4.json
-./violations-TietoEVRY-2026-11-22T04-24-29_988Z-count-2.json
-./violations-Tolletaten-2026-11-22T04-24-42_833Z-count-1.json
-./violations-Top Temp AS-2026-11-22T04-24-52_322Z-SKIPPED.json
-./violations-Travel Retail Norway AS-2026-11-22T04-25-20_343Z-count-9.json
-./violations-Tromsdalen skole-2026-11-22T04-25-36_525Z-count-8.json
-./violations-Tromsø kommune-2026-11-22T04-25-47_352Z-SKIPPED.json
-./violations-Trondheim kommune-2026-11-22T04-26-01_477Z-count-0.json
-./violations-Trones skole-2026-11-22T04-26-14_878Z-count-7.json
-./violations-Tryg forsikring-2026-11-22T04-26-24_588Z-SKIPPED.json
-./violations-Trøndelag fylkeskommune-2026-11-22T04-26-34_074Z-SKIPPED.json
-./violations-Trønderenergi Nett AS-2026-11-22T04-26-46_101Z-count-1.json
-./violations-Tønsberg kommune-2026-11-22T04-27-01_459Z-count-3.json
-./violations-Uloba - Independent Living Norge SA-2026-11-22T04-27-14_711Z-count-6.json
-./violations-Ung.no-2026-11-22T04-27-27_557Z-count-1.json
-./violations-Unibuss AS-2026-11-22T04-27-41_457Z-count-4.json
-./violations-Unicare BAB AS-2026-11-22T04-27-50_251Z-SKIPPED.json
-./violations-Universitet i Agder-2026-11-22T04-28-04_630Z-count-0.json
-./violations-Universitetet i Bergen-2026-11-22T04-28-18_901Z-count-0.json
-./violations-Universitetet i Oslo-2026-11-22T04-28-32_057Z-count-2.json
-./violations-Universitetet i Stavanger-2026-11-22T04-28-55_961Z-count-1.json
-./violations-Universitetet i Sørøst-Norge-2026-11-22T04-29-11_599Z-count-0.json
-./violations-Utdanningsdirektoratet-2026-11-22T04-29-20_953Z-SKIPPED.json
-./violations-Utdanningsforbundet-2026-11-22T04-29-50_998Z-count-4.json
-./violations-Utlendingsdirektoratet-2026-11-22T04-30-05_277Z-count-4.json
-./violations-Utlendingsnemnda-2026-11-22T04-30-18_838Z-count-3.json
-./violations-Verdens Gang AS-2026-11-22T04-30-31_916Z-count-2.json
-./violations-Vestland fylkeskommune-2026-11-22T04-30-45_405Z-count-5.json
-./violations-Vestlia Resort AS-2026-11-22T04-31-13_014Z-count-7.json
-./violations-Vestre Viken HF-2026-11-22T04-31-26_936Z-count-1.json
-./violations-Vinmonopolet AS-2026-11-22T04-31-39_290Z-count-0.json
-./violations-Vitus Apotek Norsk Medisinaldepot AS-2026-11-22T04-32-02_503Z-count-5.json
-./violations-Vy Buss AS-2026-11-22T04-32-17_002Z-count-6.json
-./violations-Vygruppen AS-2026-11-22T04-32-31_710Z-count-3.json
-./violations-Widerøe AS-2026-11-22T04-32-43_819Z-count-7.json
-./violations-XXL Sport & Villmark AS-2026-11-22T04-32-57_075Z-count-0.json
-./violations-Ålesund kommune-2026-11-22T04-33-12_436Z-count-1.json
-./violations-Årvoll skole-2026-11-22T04-33-27_204Z-count-1.json
+./violations-Aberia AS-2026-11-22T09-26-54_291Z-count-6.json
+./violations-Accenture Norge-2026-11-22T09-27-08_059Z-count-1.json
+./violations-Adecco Norge AS-2026-11-22T09-27-21_903Z-count-5.json
+./violations-Adresseavisen AS-2026-11-22T09-27-38_295Z-count-9.json
+./violations-Aftenposten AS-2026-11-22T09-27-52_642Z-count-2.json
+./violations-Agder fylkeskommune-2026-11-22T09-28-06_536Z-count-1.json
+./violations-Agderposten AS-2026-11-22T09-28-23_005Z-count-4.json
+./violations-Akershus fylkeskommune-2026-11-22T09-28-38_321Z-count-1.json
+./violations-Aktiv Eiendomsmegling AS-2026-11-22T09-28-53_244Z-count-3.json
+./violations-Aleris Helse AS-2026-11-22T09-29-05_941Z-count-0.json
+./violations-Alta ungdomsskole-2026-11-22T09-29-20_057Z-count-1.json
+./violations-Amalie Skram videregående skole-2026-11-22T09-29-33_221Z-count-4.json
+./violations-Arbeids- og velferdsetaten-2026-11-22T09-29-47_003Z-count-1.json
+./violations-Arendal kommune-2026-11-22T09-30-11_821Z-count-1.json
+./violations-Arkitektur og designhøyskolen i Oslo-2026-11-22T09-30-25_593Z-count-0.json
+./violations-Arngren-2026-11-22T09-30-47_771Z-count-6.json
+./violations-Asker og Bærum Budstikke AS-2026-11-22T09-31-14_402Z-count-7.json
+./violations-Askvoll kommune-2026-11-22T09-31-33_620Z-count-3.json
+./violations-Assistermeg AS-2026-11-22T09-31-50_358Z-count-0.json
+./violations-Atea Norge-2026-11-22T09-32-05_963Z-count-5.json
+./violations-BKK AS-2026-11-22T09-32-19_289Z-count-4.json
+./violations-BN Bank ASA-2026-11-22T09-32-32_966Z-count-4.json
+./violations-BPA Nord-2026-11-22T09-32-47_058Z-count-1.json
+./violations-Bank Norwegian AS-2026-11-22T09-33-00_070Z-count-2.json
+./violations-Barne-, ungdoms-, og familiedirektoratet-2026-11-22T09-33-13_442Z-count-1.json
+./violations-Bekk-2026-11-22T09-33-28_223Z-count-1.json
+./violations-Bergen Kino AS-2026-11-22T09-33-54_560Z-count-8.json
+./violations-Bergen Røde Kors Sykehjem AS-2026-11-22T09-34-09_551Z-count-1.json
+./violations-Bergen kommune-2026-11-22T09-34-23_682Z-count-0.json
+./violations-Bergens Tidende AS-2026-11-22T09-34-37_953Z-count-1.json
+./violations-Bergensavisen AS-2026-11-22T09-34-55_913Z-count-8.json
+./violations-Best Western AS-2026-11-22T09-35-10_789Z-count-2.json
+./violations-Biltema AS-2026-11-22T09-35-29_383Z-count-11.json
+./violations-Bladet Nordlys AS-2026-11-22T09-35-46_619Z-count-10.json
+./violations-Bladet Vesterålen AS-2026-11-22T09-36-03_388Z-count-7.json
+./violations-Bodø videregående skole-2026-11-22T09-36-18_019Z-count-2.json
+./violations-Bouvet Norge-2026-11-22T09-36-31_849Z-count-6.json
+./violations-Breidablikk ungdomsskole-2026-11-22T09-36-46_740Z-count-2.json
+./violations-COOP Norge SA-2026-11-22T09-37-18_422Z-count-5.json
+./violations-Capgemini Norge-2026-11-22T09-37-32_456Z-count-8.json
+./violations-Circle K AS-2026-11-22T09-37-47_590Z-count-7.json
+./violations-Clas Ohlson AS-2026-11-22T09-38-06_107Z-count-7.json
+./violations-Colosseumklinikken AS-2026-11-22T09-38-29_153Z-count-2.json
+./violations-Connect Bus AS-2026-11-22T09-38-42_384Z-count-4.json
+./violations-DNB Bank ASA-2026-11-22T09-39-04_747Z-count-0.json
+./violations-Dagbladet AS-2026-11-22T09-39-24_273Z-count-8.json
+./violations-Dagbladet Finnmarken AS-2026-11-22T09-39-40_714Z-count-8.json
+./violations-Dagens Næringsliv AS-2026-11-22T09-39-56_565Z-count-7.json
+./violations-Dagsavisen AS-2026-11-22T09-40-31_986Z-count-9.json
+./violations-Dalane Tidende AS-2026-11-22T09-40-51_556Z-count-8.json
+./violations-Danske Bank AS-2026-11-22T09-41-05_406Z-count-1.json
+./violations-De Bergenske AS-2026-11-22T09-41-20_054Z-count-3.json
+./violations-Dedicare AS-2026-11-22T09-41-33_889Z-count-9.json
+./violations-Deloitte Norge-2026-11-22T09-41-57_249Z-count-4.json
+./violations-Den Nationale Scene AS-2026-11-22T09-42-11_208Z-count-5.json
+./violations-Departementenes sikkerhets- og serviceorganisasjon-2026-11-22T09-42-24_565Z-count-0.json
+./violations-Dfind Consulting-2026-11-22T09-42-37_936Z-count-2.json
+./violations-Digitaliseringsdirektoratet-2026-11-22T09-42-52_135Z-count-0.json
+./violations-Direktoratet for e-helse-2026-11-22T09-43-06_488Z-count-3.json
+./violations-Direktoratet for utviklingssamarbeid-2026-11-22T09-43-20_288Z-count-3.json
+./violations-Drammens Tidende AS-2026-11-22T09-43-38_527Z-count-7.json
+./violations-EY-2026-11-22T09-44-00_972Z-count-2.json
+./violations-Eidsiva Bredbånd AS-2026-11-22T09-44-14_402Z-count-6.json
+./violations-Eiendomsmegler 1 AS-2026-11-22T09-44-28_485Z-count-1.json
+./violations-Eiendomsmelger Krogsveen AS-2026-11-22T09-44-50_461Z-count-2.json
+./violations-Eika Gruppen AS-2026-11-22T09-45-06_335Z-count-2.json
+./violations-Elvia AS-2026-11-22T09-45-28_490Z-count-4.json
+./violations-Experis AS-2026-11-22T09-45-56_412Z-count-1.json
+./violations-Extra Leker Butikker AS-2026-11-22T09-46-11_436Z-count-9.json
+./violations-Fagerlund skole-2026-11-22T09-46-26_338Z-count-0.json
+./violations-Fagforbundet-2026-11-22T09-46-40_573Z-count-3.json
+./violations-Family Sports Club AS-2026-11-22T09-46-55_155Z-count-5.json
+./violations-Fana Sparebank-2026-11-22T09-47-09_043Z-count-4.json
+./violations-Farnes skule-2026-11-22T09-47-23_504Z-count-3.json
+./violations-Fellesforbundet-2026-11-22T09-47-38_311Z-count-3.json
+./violations-Fevik skole-2026-11-22T09-47-52_345Z-count-2.json
+./violations-Finnmarkssykehuset HF-2026-11-22T09-48-06_019Z-count-1.json
+./violations-Firda Media AS-2026-11-22T09-48-25_215Z-count-8.json
+./violations-First Hotels AS-2026-11-22T09-48-41_070Z-count-1.json
+./violations-Fjord1 ASA-2026-11-22T09-48-54_670Z-count-2.json
+./violations-Flytoget AS-2026-11-22T09-49-29_421Z-count-7.json
+./violations-Forsvaret-2026-11-22T09-49-42_636Z-count-1.json
+./violations-Fredrik II videregående skole-2026-11-22T09-49-58_046Z-count-1.json
+./violations-Fredriksstad Blad AS-2026-11-22T09-50-14_849Z-count-9.json
+./violations-Fredrikstad kommune-2026-11-22T09-50-34_253Z-count-4.json
+./violations-Frende Skadeforsikring AS-2026-11-22T09-50-48_162Z-count-3.json
+./violations-Fresh Fitness AS-2026-11-22T09-51-02_885Z-count-0.json
+./violations-Fylkesmannen i Oslo og Akershus-2026-11-22T09-51-16_251Z-count-0.json
+./violations-Fürst Med-Lab AS-2026-11-22T09-51-29_776Z-count-1.json
+./violations-Hammerfest kommune-2026-11-22T09-51-55_199Z-count-4.json
+./violations-Handel og Kontor i Norge-2026-11-22T09-52-09_877Z-count-5.json
+./violations-Handelsbanken-2026-11-22T09-52-25_220Z-count-0.json
+./violations-Harstad kommune-2026-11-22T09-52-40_122Z-count-0.json
+./violations-Haugesund Sparebank-2026-11-22T09-52-55_994Z-count-1.json
+./violations-Haugesund kommune-2026-11-22T09-53-10_945Z-count-3.json
+./violations-Helse Bergen HF-2026-11-22T09-53-25_083Z-count-1.json
+./violations-Helsedirektoratet-2026-11-22T09-53-38_391Z-count-3.json
+./violations-Hosle skole-2026-11-22T09-53-51_898Z-count-5.json
+./violations-Hotel Alexandra AS-2026-11-22T09-54-05_735Z-count-10.json
+./violations-Humana Helse AS-2026-11-22T09-54-19_519Z-count-0.json
+./violations-Hurtigruten AS-2026-11-22T09-54-33_194Z-count-4.json
+./violations-Husbanken-2026-11-22T09-54-47_304Z-count-0.json
+./violations-Høgskulen på Vestlandet-2026-11-22T09-55-01_243Z-count-3.json
+./violations-If Skadeforsikring NUF-2026-11-22T09-55-14_547Z-count-3.json
+./violations-Inklud-2026-11-22T09-55-27_756Z-count-0.json
+./violations-Ishavsbyen videregående skole-2026-11-22T09-55-42_918Z-count-2.json
+./violations-Itera-2026-11-22T09-55-56_314Z-count-5.json
+./violations-JAG Assistanse AS-2026-11-22T09-56-10_906Z-count-8.json
+./violations-Jevnaker ungdomsskole-2026-11-22T09-56-25_555Z-count-0.json
+./violations-Jobzone Norge AS-2026-11-22T09-56-39_775Z-count-6.json
+./violations-Jotunheimen og Valdresruten Bilselskap AS-2026-11-22T09-56-55_163Z-count-6.json
+./violations-Jysk AS-2026-11-22T09-57-09_453Z-count-3.json
+./violations-KLP Banken AS-2026-11-22T09-57-23_847Z-count-0.json
+./violations-Karmøy kommune-2026-11-22T09-57-47_737Z-count-2.json
+./violations-KildeGruppen AS-2026-11-22T09-58-09_489Z-count-1.json
+./violations-Komplett Services AS-2026-11-22T09-58-35_147Z-count-5.json
+./violations-Kongsberg kommune-2026-11-22T09-58-49_102Z-count-0.json
+./violations-Kragerø skole-2026-11-22T09-59-03_891Z-count-3.json
+./violations-Kreftforeningen-2026-11-22T09-59-19_138Z-count-4.json
+./violations-Kriminalomsorgsdirektoratet-2026-11-22T09-59-32_435Z-count-0.json
+./violations-Kristiansand Dyrepark AS-2026-11-22T09-59-46_928Z-count-4.json
+./violations-Kristiansand kommune-2026-11-22T10-00-02_042Z-count-3.json
+./violations-Kuben videregående skole-2026-11-22T10-00-26_202Z-count-5.json
+./violations-Kvadraturen skolesenter-2026-11-22T10-00-40_789Z-count-3.json
+./violations-LO - Landsorganisasjonen i Norge-2026-11-22T10-00-54_658Z-count-3.json
+./violations-Landbruksdirektoratet-2026-11-22T10-01-08_216Z-count-1.json
+./violations-Landkreditt Bank AS-2026-11-22T10-01-22_436Z-count-7.json
+./violations-Lillestrøm kommune-2026-11-22T10-01-57_546Z-count-0.json
+./violations-Lofotr Vikingmuseum AS-2026-11-22T10-02-12_613Z-count-9.json
+./violations-Læringsverkstedet AS-2026-11-22T09-26-55_876Z-count-7.json
+./violations-Lørenskog kommune-2026-11-22T09-27-10_599Z-count-3.json
+./violations-Manpower AS-2026-11-22T09-27-25_750Z-count-5.json
+./violations-Mattilsynet-2026-11-22T09-27-39_253Z-count-0.json
+./violations-Mediehuset Nettavisen AS-2026-11-22T09-27-55_561Z-count-9.json
+./violations-Molde kommune-2026-11-22T09-28-10_001Z-count-3.json
+./violations-Molde videregående skole-2026-11-22T09-28-23_839Z-count-1.json
+./violations-Museene i Sør-Trøndelag AS-2026-11-22T09-28-37_723Z-count-1.json
+./violations-NITO - Norges ingeniør- og teknologiorganisasjon-2026-11-22T09-28-50_902Z-count-0.json
+./violations-Nille AS-2026-11-22T09-29-05_571Z-count-7.json
+./violations-Nord studentsamskipnad-2026-11-22T09-29-18_213Z-count-0.json
+./violations-Nord universitet-2026-11-22T09-29-31_457Z-count-0.json
+./violations-Nordea Bank AB-2026-11-22T09-29-45_705Z-count-1.json
+./violations-Nordic Choice Hotels-2026-11-22T09-29-59_969Z-count-1.json
+./violations-Nordre Follo kommune-2026-11-22T09-30-20_163Z-count-1.json
+./violations-Nordvik & Partners Eiendomsmegling AS-2026-11-22T09-30-35_842Z-count-4.json
+./violations-Norefjell Ski & Spa AS-2026-11-22T09-30-48_818Z-count-2.json
+./violations-Norges KFUK-KFUM-2026-11-22T09-31-07_766Z-count-4.json
+./violations-Norges forskningsråd-2026-11-22T09-31-31_216Z-count-4.json
+./violations-Norges idrettshøgskole-2026-11-22T09-31-44_923Z-count-0.json
+./violations-Norgesbuss AS-2026-11-22T09-32-00_464Z-count-4.json
+./violations-Norgesnett AS-2026-11-22T09-32-15_502Z-count-3.json
+./violations-Norled AS-2026-11-22T09-32-28_451Z-count-2.json
+./violations-Norsk Rikskringkasting AS-2026-11-22T09-32-53_132Z-count-0.json
+./violations-Norsk Sykepleierforbund-2026-11-22T09-33-07_608Z-count-0.json
+./violations-Norsk pasientskadeerstatning-2026-11-22T09-33-21_247Z-count-1.json
+./violations-Nøkleby skole-2026-11-22T09-33-44_743Z-count-3.json
+./violations-OBOS Eiendomsmeglere AS-2026-11-22T09-33-59_021Z-count-0.json
+./violations-Oppegård kommune-2026-11-22T09-34-13_506Z-count-1.json
+./violations-Orkla Sparebank-2026-11-22T09-34-28_713Z-count-1.json
+./violations-Oslo Nye Teater AS-2026-11-22T09-34-43_044Z-count-4.json
+./violations-Oslo universitetssykehus HF-2026-11-22T09-34-56_022Z-count-1.json
+./violations-P4 Radio AS-2026-11-22T09-35-10_867Z-count-8.json
+./violations-Panorama Eiendomsmegling AS-2026-11-22T09-35-24_388Z-count-2.json
+./violations-Politiet-2026-11-22T09-35-47_479Z-count-1.json
+./violations-Porsgrunn kommune-2026-11-22T09-36-00_759Z-count-0.json
+./violations-Rana kommune-2026-11-22T09-36-15_223Z-count-3.json
+./violations-Redd Barna-2026-11-22T09-36-29_598Z-count-2.json
+./violations-Registerenheten i Brønnøysund-2026-11-22T09-36-43_929Z-count-0.json
+./violations-Rema 1000-2026-11-22T09-36-58_830Z-count-5.json
+./violations-Riksteatret-2026-11-22T09-37-12_174Z-count-3.json
+./violations-Rikstv AS-2026-11-22T09-37-25_896Z-count-1.json
+./violations-Ringerike kommune-2026-11-22T09-37-41_694Z-count-5.json
+./violations-SEB - Skandinaviska Enskilda Banken NUF-2026-11-22T09-38-13_156Z-count-1.json
+./violations-Sandefjord videregående skole-2026-11-22T09-38-29_803Z-count-1.json
+./violations-Sandnes kommune-2026-11-22T09-38-43_816Z-count-2.json
+./violations-Sarpsborg kommune-2026-11-22T09-38-57_458Z-count-6.json
+./violations-Sbanken ASA-2026-11-22T09-39-10_264Z-count-0.json
+./violations-Skadberg skole-2026-11-22T09-39-32_584Z-count-2.json
+./violations-Skagen AS-2026-11-22T09-39-46_089Z-count-4.json
+./violations-Skatteetaten-2026-11-22T09-40-00_865Z-count-0.json
+./violations-Skranevatnet skole-2026-11-22T09-40-18_295Z-count-1.json
+./violations-Sola Strand Hotel-2026-11-22T09-40-32_243Z-count-3.json
+./violations-Solstrand Hotel & Bad AS-2026-11-22T09-40-45_588Z-count-7.json
+./violations-Sopra Steria Norge-2026-11-22T09-41-01_193Z-count-0.json
+./violations-Sparebank 1 DA-2026-11-22T09-41-15_836Z-count-3.json
+./violations-St. Olavs hospital HF-2026-11-22T09-41-29_410Z-count-1.json
+./violations-Statens lånekasse for utdanning-2026-11-22T09-41-42_839Z-count-2.json
+./violations-Statens vegvesen-2026-11-22T09-42-06_937Z-count-0.json
+./violations-Statistisk sentralbyrå-2026-11-22T09-42-21_033Z-count-1.json
+./violations-Statped-2026-11-22T09-42-34_282Z-count-1.json
+./violations-Stavanger Aftenblad AS-2026-11-22T09-42-49_536Z-count-4.json
+./violations-Stavanger kommune-2026-11-22T09-43-11_722Z-count-2.json
+./violations-Steinerskolen i Stavanger-2026-11-22T09-43-24_926Z-count-4.json
+./violations-Stiftelsen Bymuseet i Bergen-2026-11-22T09-43-50_018Z-count-8.json
+./violations-Stiftelsen Danvik-2026-11-22T09-44-02_874Z-count-3.json
+./violations-Stiftelsen Flyktninghjelpen-2026-11-22T09-44-16_870Z-count-3.json
+./violations-Stiftelsen Handelshøyskolen BI-2026-11-22T09-44-30_938Z-count-1.json
+./violations-Stiftelsen Hudøy-2026-11-22T09-44-55_867Z-count-5.json
+./violations-Stiftelsen Lillehammer Museum-2026-11-22T09-45-08_322Z-count-2.json
+./violations-Stiftelsen Nasjonalmuseet for Kunst-2026-11-22T09-45-22_399Z-count-4.json
+./violations-Stiftelsen Norlandsmuseet-2026-11-22T09-45-36_981Z-count-4.json
+./violations-Stiftelsen norsk teknisk museum-2026-11-22T09-45-51_612Z-count-8.json
+./violations-Storebrand ASA-2026-11-22T09-46-05_106Z-count-1.json
+./violations-Stormberg AS-2026-11-22T09-46-19_564Z-count-6.json
+./violations-Stortinget-2026-11-22T09-46-35_464Z-count-1.json
+./violations-Strindheim skole-2026-11-22T09-46-49_858Z-count-0.json
+./violations-Studentsamskipnaden i Agder-2026-11-22T09-47-03_981Z-count-0.json
+./violations-Studentsamskipnaden i Innlandet-2026-11-22T09-47-19_062Z-count-4.json
+./violations-Studentsamskipnaden på Vestlandet-2026-11-22T09-47-32_210Z-count-2.json
+./violations-Sunnaas sykehus HF-2026-11-22T09-47-44_993Z-count-1.json
+./violations-Sunnmørsposten AS-2026-11-22T09-48-01_440Z-count-7.json
+./violations-Sykehuset Innlandet HF-2026-11-22T09-48-15_214Z-count-1.json
+./violations-Synsam Norge AS-2026-11-22T09-48-31_859Z-count-1.json
+./violations-Sør-Varanger kommune-2026-11-22T09-48-47_581Z-count-2.json
+./violations-Tannhelse Rogaland FKF-2026-11-22T09-49-01_328Z-count-4.json
+./violations-Teknisk Ukeblad Media AS-2026-11-22T09-49-41_954Z-count-9.json
+./violations-Telenor ASA-2026-11-22T09-49-57_025Z-count-4.json
+./violations-Telia Norge AS-2026-11-22T09-50-11_554Z-count-3.json
+./violations-The Thief Hotel AS-2026-11-22T09-50-30_277Z-count-4.json
+./violations-Thon Hotels AS-2026-11-22T09-50-49_439Z-count-4.json
+./violations-TietoEVRY-2026-11-22T09-51-03_298Z-count-2.json
+./violations-Tolletaten-2026-11-22T09-51-16_008Z-count-1.json
+./violations-Travel Retail Norway AS-2026-11-22T09-51-52_661Z-count-9.json
+./violations-Tromsdalen skole-2026-11-22T09-52-07_712Z-count-8.json
+./violations-Trondheim kommune-2026-11-22T09-52-32_031Z-count-0.json
+./violations-Trones skole-2026-11-22T09-52-46_004Z-count-7.json
+./violations-Trønderenergi Nett AS-2026-11-22T09-53-17_974Z-count-1.json
+./violations-Tønsberg kommune-2026-11-22T09-53-33_079Z-count-3.json
+./violations-Uloba - Independent Living Norge SA-2026-11-22T09-53-47_331Z-count-6.json
+./violations-Ung.no-2026-11-22T09-54-00_958Z-count-1.json
+./violations-Unibuss AS-2026-11-22T09-54-14_369Z-count-4.json
+./violations-Universitet i Agder-2026-11-22T09-54-37_520Z-count-0.json
+./violations-Universitetet i Bergen-2026-11-22T09-54-50_911Z-count-0.json
+./violations-Universitetet i Oslo-2026-11-22T09-55-04_694Z-count-2.json
+./violations-Universitetet i Stavanger-2026-11-22T09-55-29_722Z-count-1.json
+./violations-Universitetet i Sørøst-Norge-2026-11-22T09-55-46_434Z-count-0.json
+./violations-Utlendingsdirektoratet-2026-11-22T09-56-18_063Z-count-4.json
+./violations-Utlendingsnemnda-2026-11-22T09-56-31_479Z-count-3.json
+./violations-Verdens Gang AS-2026-11-22T09-56-45_647Z-count-3.json
+./violations-Vestland fylkeskommune-2026-11-22T09-56-59_387Z-count-5.json
+./violations-Vestlia Resort AS-2026-11-22T09-57-29_159Z-count-7.json
+./violations-Vestre Viken HF-2026-11-22T09-57-43_535Z-count-1.json
+./violations-Vinmonopolet AS-2026-11-22T09-57-56_218Z-count-0.json
+./violations-Vitus Apotek Norsk Medisinaldepot AS-2026-11-22T09-58-20_259Z-count-5.json
+./violations-Vy Buss AS-2026-11-22T09-58-35_121Z-count-6.json
+./violations-Vygruppen AS-2026-11-22T09-58-50_035Z-count-3.json
+./violations-XXL Sport & Villmark AS-2026-11-22T09-59-13_204Z-count-0.json
+./violations-Ålesund kommune-2026-11-22T09-59-28_575Z-count-1.json
+./violations-Årvoll skole-2026-11-22T09-59-43_290Z-count-1.json
