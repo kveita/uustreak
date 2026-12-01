@@ -49,9 +49,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-03-11",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 258
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 266
       }
     ]
   },
@@ -69,9 +69,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-08-27",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 89
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 97
       }
     ]
   },
@@ -101,9 +101,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2025-09-21",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 429
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 437
       }
     ]
   },
@@ -127,9 +127,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-01-08",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 320
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 328
       }
     ]
   },
@@ -153,9 +153,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-10-14",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 41
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 49
       }
     ]
   },
@@ -191,9 +191,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2025-12-05",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 354
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 362
       }
     ]
   },
@@ -293,9 +293,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2025-11-19",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 370
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 378
       }
     ]
   },
@@ -389,9 +389,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-09-21",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 64
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 72
       }
     ]
   },
@@ -439,9 +439,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-05-09",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 199
+        "toDate": "2026-11-29",
+        "unlockedDate": "2026-11-29",
+        "streakDays": 205
       }
     ]
   },
@@ -569,9 +569,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2025-09-18",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 432
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 440
       }
     ]
   },
@@ -711,9 +711,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-10-14",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 41
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 49
       }
     ]
   },
@@ -816,9 +816,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2025-09-18",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 432
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 440
       }
     ]
   },
@@ -904,11 +904,17 @@
         "unlockedDate": "2026-09-30"
       },
       {
+        "type": "streak_100",
+        "fromDate": "2026-08-20",
+        "toDate": "2026-11-29",
+        "unlockedDate": "2026-11-29"
+      },
+      {
         "type": "longest_streak",
         "fromDate": "2026-08-20",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 96
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 104
       }
     ]
   },
@@ -1137,9 +1143,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-11-11",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 13
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 21
       }
     ]
   },
@@ -1169,9 +1175,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2025-11-08",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 381
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 389
       }
     ]
   },
@@ -1189,9 +1195,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-11-19",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 5
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 13
       }
     ]
   },
@@ -1221,9 +1227,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2025-10-08",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 412
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 420
       }
     ]
   },
@@ -1381,9 +1387,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-10-22",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 33
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 41
       }
     ]
   },
@@ -1425,9 +1431,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-07-05",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 142
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 150
       }
     ]
   },
@@ -1542,9 +1548,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-05-16",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 192
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 200
       }
     ]
   },
@@ -1700,9 +1706,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-05-27",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 181
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 189
       }
     ]
   },
@@ -1762,9 +1768,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-05-23",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 185
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 193
       }
     ]
   },
@@ -1941,7 +1947,15 @@
     "name": "Elkjøp AS",
     "Samfunnsområde": "Varehandel, elforsyning, internett",
     "baseURL": "https://www.elkjop.no/",
-    "achievements": []
+    "achievements": [
+      {
+        "type": "longest_streak",
+        "fromDate": "2026-12-01",
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 1
+      }
+    ]
   },
   {
     "name": "Fana Sparebank",
@@ -2013,9 +2027,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2025-09-18",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 432
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 440
       }
     ]
   },
@@ -2391,9 +2405,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2026-03-14",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 255
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 263
       }
     ]
   },
@@ -2854,9 +2868,9 @@
       {
         "type": "longest_streak",
         "fromDate": "2025-09-18",
-        "toDate": "2026-11-23",
-        "unlockedDate": "2026-11-23",
-        "streakDays": 432
+        "toDate": "2026-12-01",
+        "unlockedDate": "2026-12-01",
+        "streakDays": 440
       }
     ]
   },
