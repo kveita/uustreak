@@ -1,0 +1,14 @@
+{
+  "project": "Haugesund Sparebank",
+  "timestamp": "2026-12-20T03:24:33.559Z",
+  "url": "https://www.haugesund-sparebank.no/",
+  "total_violations": null,
+  "skipped": true,
+  "skip_scoring": true,
+  "skip_streak": true,
+  "skip_reason": "HTTP status 403",
+  "http_status": 403,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": []
+}

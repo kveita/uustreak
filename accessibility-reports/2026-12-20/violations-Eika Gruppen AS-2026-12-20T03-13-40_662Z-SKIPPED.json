@@ -1,0 +1,14 @@
+{
+  "project": "Eika Gruppen AS",
+  "timestamp": "2026-12-20T03:13:40.662Z",
+  "url": "https://eika.no/",
+  "total_violations": null,
+  "skipped": true,
+  "skip_scoring": true,
+  "skip_streak": true,
+  "skip_reason": "HTTP status 403",
+  "http_status": 403,
+  "browser_used": "chromium",
+  "fallback_used": false,
+  "violations": []
+}
